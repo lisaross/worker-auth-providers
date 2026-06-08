@@ -16,8 +16,8 @@
     "prettier-eslint": "^13.0.0"
   },
   "dependencies": {
-    "@aws-sdk/client-sns": "^3.24.0",
-    "jsonwebtoken": "^8.5.1",
+    "@aws-sdk/client-sns": "^3.1063.0",
+    "jsonwebtoken": "^9.0.0",
     "query-string": "^7.0.1"
   }
 }
